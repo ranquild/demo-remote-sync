@@ -1,0 +1,6 @@
+name: Official content
+entity_id: cKMYODmN_7nR-KMUXN562
+slug: official_content
+serdes/meta:
+- model: Collection
+is_remote_synced: true
