@@ -1,0 +1,6 @@
+name: Official reports
+entity_id: Daylr4x-2AIwRv8sLgsKY
+slug: official_reports
+serdes/meta:
+- model: Collection
+is_remote_synced: true
