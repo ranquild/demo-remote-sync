@@ -1,0 +1,21 @@
+name: Products
+entity_id: -bQ9i9biQ93rRA03bkwN_
+creator_id: alexander.polyankin@metabase.com
+display: table
+collection_id: Daylr4x-2AIwRv8sLgsKY
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Sample Database
+  stages:
+  - source-table:
+    - Sample Database
+    - null
+    - PRODUCTS
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+card_schema: 24
+serdes/meta:
+- model: Card
+type: question
